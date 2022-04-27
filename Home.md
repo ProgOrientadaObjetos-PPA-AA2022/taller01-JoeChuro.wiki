@@ -1,1 +1,1 @@
-Welcome to the taller01-JoeChuro wiki!
+![MAPA REALIZADO EN WORD](https://drive.google.com/file/d/1szSMQR7nR6ZN980Rrw2jm5Js6Rz8kiwT/view?usp=sharing)
