@@ -1,1 +1,1 @@
-![MAPA REALIZADO EN WORD](https://drive.google.com/file/d/1szSMQR7nR6ZN980Rrw2jm5Js6Rz8kiwT/view?usp=sharing)
+https://github.com/ProgOrientadaObjetos-PPA-AA2022/taller01-JoeChuro/blob/main/mapa.jpg
