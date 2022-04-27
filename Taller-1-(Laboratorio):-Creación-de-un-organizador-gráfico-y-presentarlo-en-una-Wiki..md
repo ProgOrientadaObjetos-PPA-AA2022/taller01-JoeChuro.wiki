@@ -1,1 +1,2 @@
-Welcome to the taller01-JoeChuro wiki!
+Temática: Pilares fundamentales de Programación Orientada a Objetos.
+
