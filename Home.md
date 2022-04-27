@@ -1,1 +1,1 @@
-https://github.com/ProgOrientadaObjetos-PPA-AA2022/taller01-JoeChuro/blob/main/mapa.jpg
+![](https://github.com/ProgOrientadaObjetos-PPA-AA2022/taller01-JoeChuro/blob/main/mapa.jpg)
